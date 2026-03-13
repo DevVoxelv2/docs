@@ -18,7 +18,10 @@
             "pages": [
               "index",
               "quickstart",
-              "account"
+              "account",
+              "rules",
+              "faq",
+              "resources"
             ]
           },
           {
@@ -26,7 +29,8 @@
             "pages": [
               "plugins/upload",
               "plugins/markdown",
-              "plugins/versions"
+              "plugins/versions",
+              "plugins/tips"
             ]
           }
         ]
