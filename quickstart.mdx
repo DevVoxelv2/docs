@@ -1,80 +1,64 @@
 ---
 title: "Quickstart"
-description: "Start building awesome documentation in minutes"
+description: "Publish your first plugin on CraftingStudio Pro in three easy steps"
 ---
 
 ## Get started in three steps
 
-Get your documentation site running locally and make your first customization.
+Follow this guide to get your project onto the CraftingStudio Pro marketplace.
 
-### Step 1: Set up your local environment
+### Step 1: Create an Account
+
+First, you need a developer account.
 
 <AccordionGroup>
-  <Accordion icon="copy" title="Clone your docs locally">
-    During the onboarding process, you created a GitHub repository with your docs content if you didn't already have one. You can find a link to this repository in your [dashboard](https://dashboard.mintlify.com).
-    
-    To clone the repository locally so that you can make and preview changes to your docs, follow the [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) guide in the GitHub docs.
-  </Accordion>
-  <Accordion icon="rectangle-terminal" title="Start the preview server">
-    1. Install the Mintlify CLI: `npm i -g mint`
-    2. Navigate to your docs directory and run: `mint dev`
-    3. Open `http://localhost:3000` to see your docs live!
-    
-    <Tip>Your preview updates automatically as you edit files.</Tip>
+  <Accordion icon="user-plus" title="Register on the platform">
+    Go to the [Registration Page](https://craftingstudiopro.de/register) and create your free developer account. Don't forget to confirm your email address to unlock all features.
   </Accordion>
 </AccordionGroup>
 
-### Step 2: Deploy your changes
+### Step 2: Prepare your Plugin
+
+Make sure your project is ready for the community.
 
 <AccordionGroup>
-  <Accordion icon="github" title="Install our GitHub app">
-    Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app).
+  <Accordion icon="puzzle-piece" title="Compile and Document">
+    Compile your project as a `.jar` or `.zip` file. We recommend preparing a clear description and some high-quality screenshots to showcase your work.
     
-    Our GitHub app automatically deploys your changes to your docs site, so you don't need to manage deployments yourself.
-</Accordion>
-<Accordion icon="palette" title="Update your site name and colors">
-    For a first change, let's update the name and colors of your docs site.
-
-    1. Open `docs.json` in your editor.
-    2. Change the `"name"` field to your project name.
-    3. Update the `"colors"` to match your brand.
-    4. Save and see your changes instantly at `http://localhost:3000`.
-
-    <Tip>Try changing the primary color to see an immediate difference!</Tip>
+    <Tip>Check our [Markdown Guide](/plugins/markdown) to learn how to style your resource page.</Tip>
   </Accordion>
 </AccordionGroup>
 
-### Step 3: Go live
+### Step 3: Upload & Release
 
-<Accordion icon="rocket" title="Publish your docs">
-  1. Commit and push your changes.
-  2. Your docs will update and be live in moments!
-</Accordion>
+Time to go live!
 
-## Next steps
+<AccordionGroup>
+  <Accordion icon="cloud-arrow-up" title="Upload via Dashboard">
+    Head over to your [Developer Dashboard](https://craftingstudiopro.de/dashboard/plugins/new) and start the upload process. Once submitted, our team will review your resource for quality and security.
+  </Accordion>
 
-Now that you have your docs running, explore these key features:
+  <Accordion icon="terminal" title="Upload via API">
+    Advanced users can also upload plugins directly via our REST API. This is perfect for CI/CD integrations with GitHub Actions.
+    
+    <Tip>See the [REST API Basics](/api) for more information on automated uploads.</Tip>
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+Now that your project is live, you can explore advanced features:
 
 <CardGroup cols={2}>
-
-<Card title="Write Content" icon="pen-to-square" href="/essentials/markdown">
-  Learn MDX syntax and start writing your documentation.
-</Card>
-
-<Card title="Customize style" icon="palette" href="/essentials/settings">
-  Make your docs match your brand perfectly.
-</Card>
-
-<Card title="Add code examples" icon="square-code" href="/essentials/code">
-  Include syntax-highlighted code blocks.
-</Card>
-
-<Card title="API documentation" icon="code" href="/api-reference/introduction">
-  Auto-generate API docs from OpenAPI specs.
-</Card>
-
+  <Card title="License System" icon="shield-check" href="/licenses">
+    Protect your work with our premium license system.
+  </Card>
+  <Card title="API Keys" icon="key" href="/api-keys">
+    Automate your workflow with API keys.
+  </Card>
 </CardGroup>
 
 <Note>
-  **Need help?** See our [full documentation](https://mintlify.com/docs) or join our [community](https://mintlify.com/community).
+  **Need help?** Join our [Discord community](https://discord.gg/craftingstudiopro) for support from our team and other developers.
 </Note>
+

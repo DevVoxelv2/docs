@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "CraftingStudio Pro Documentation",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
@@ -18,51 +18,34 @@
             "pages": [
               "index",
               "quickstart",
-              "development"
+              "account"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Plugin Management",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "plugins/upload",
+              "plugins/markdown",
+              "plugins/versions"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "API Reference",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Basics",
             "pages": [
-              "api-reference/introduction"
+              "api",
+              "auth",
+              "api-keys"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Systems",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "licenses"
             ]
           }
         ]
@@ -71,14 +54,14 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Dashboard",
+          "href": "https://craftingstudiopro.de/dashboard",
+          "icon": "grid"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Discord",
+          "href": "https://discord.gg/craftingstudiopro",
+          "icon": "discord"
         }
       ]
     }
@@ -91,13 +74,13 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "https://discord.gg/craftingstudiopro"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Marketplace",
+      "href": "https://craftingstudiopro.de"
     }
   },
   "contextual": {
@@ -114,9 +97,8 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/CraftingStudioP",
+      "github": "https://github.com/CraftingStudioPro"
     }
   }
 }
